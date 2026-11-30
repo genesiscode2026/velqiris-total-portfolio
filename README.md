@@ -1,18 +1,18 @@
 # VELQIRIS Total Portfolio
 
-> Use, license or acquire tested VELQIRIS software: a live Base USDC x402 endpoint, an automatically delivered commercial evidence bundle, or the complete source-code portfolio.
+> Use, license or acquire tested VELQIRIS software: a live Base USDC x402 endpoint, an automatically delivered commercial evidence bundle (29 USDC), or the complete source-code portfolio ($6,900 / $3,900 carve-out).
 >
 > **NOTICE:** Publicly viewable demonstration source. No commercial licence is granted. The proprietary integration stack (Byzantine consensus, MAD filtering, 2,745 tests) is available for acquisition.
 
-[Use Release Guardian · 0.005 USDC](https://genesis-agent-tools.genesisagenttools.workers.dev/release-guardian) · [Buy Signed Release Bundle · 79 USDC](https://x402git.com/genesiscode2026/genesis-mcp-production-readiness?campaign_id=portfolio-readme) · [View acquisition options](https://genesiscode2026.github.io/velqiris-total-portfolio/#buy-now) · [⚡ Live WebGL2 Demo](https://genesiscode2026.github.io/velqiris-total-portfolio/heatmap.html) · [Public proof](https://genesiscode2026.github.io/velqiris-total-portfolio/proof.html)
+[Use Release Guardian · 0.005 USDC](https://genesis-agent-tools.genesisagenttools.workers.dev/release-guardian) · [Buy Signed Release Bundle · 29 USDC](https://x402git.com/genesiscode2026/genesis-mcp-production-readiness?campaign_id=portfolio-readme) · [View acquisition options](https://genesiscode2026.github.io/velqiris-total-portfolio/#buy-now) · [⚡ Live WebGL2 Demo](https://genesiscode2026.github.io/velqiris-total-portfolio/heatmap.html) · [Public proof](https://genesiscode2026.github.io/velqiris-total-portfolio/proof.html)
 
 ## Three commercial routes
 
 | Route | Price | Delivery |
 |---|---:|---|
 | Release Guardian pay-per-use API | 0.005 USDC per quick check | Automated HTTP 402 on Base; no account or API key |
-| Signed Release Bundle | 79 USDC one-time | Automated checkout and signed ZIP delivery through X402 Git |
-| Total source-code portfolio | $6,900 asking price | Signed asset schedule, Base USDC or Escrow.com, controlled handover |
+| Signed Release Bundle | 29 USDC one-time | Automated checkout and signed ZIP delivery through X402 Git |
+| Total source-code portfolio | $6,900 asking price | Signed asset schedule, Base USDC or No-KYC On-Chain Crypto Escrow, controlled handover |
 
 ![VELQIRIS agentic-commerce dashboard](assets/velqiris-dashboard.png)
 
@@ -57,8 +57,8 @@ The confidential archive and proprietary sources are **not published in this rep
 ## Transaction position
 
 - **Canonical Fast-Close Asking Price (Total Portfolio):** **$6,900 USD**, subject to availability, buyer qualification and signed terms.
-- **Single Exclusive Flagship Carve-Out:** **$3,900 USD** (Choice of MYMSYL, VELQIRIS x402 Stack, or ASYMTRACE+GENESIS).
-- **Settlement:** Same-day Native USDC on Base (`0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913`) or Escrow.com.
+- **Single Exclusive Flagship Carve-Out:** **$3,900 USD** (Choice of MYMSYL, VELQIRIS x402 Stack, ASYMTRACE+GENESIS, CRYCASH, or MIMARIO).
+- **Settlement:** Same-day Native USDC on Base (`0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913`) or No-KYC On-Chain Crypto Escrow.
 - Exact assets, rights, public-code treatment, exclusions, support and settlement are defined in a signed asset schedule.
 
 ## Commercial disclosures
