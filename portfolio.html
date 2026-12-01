@@ -1,0 +1,1055 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>VELQIRIS · Software Asset Portfolio & Acquisition Teaser</title>
+  <meta name="description" content="Software asset acquisition portfolio spanning high-throughput crypto intelligence, MCP AI agent tooling, FinTech payment verification gates, and enterprise DevSecOps governance.">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #070b16;
+      --panel: #0f172a;
+      --card: #131d36;
+      --border: #1e293b;
+      --primary: #8b5cf6;
+      --primary-hover: #7c3aed;
+      --accent: #10b981;
+      --gold: #f59e0b;
+      --cyan: #06b6d4;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(circle at 50% -10%, #1e1b4b, transparent 40%), var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+      line-height: 1.6;
+      padding: 0 16px;
+    }
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 48px 0 80px;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(139, 92, 246, 0.15);
+      border: 1px solid rgba(139, 92, 246, 0.4);
+      color: #c4b5fd;
+      padding: 4px 12px;
+      border-radius: 9999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: clamp(2.2rem, 5vw, 3.6rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      margin-bottom: 16px;
+      background: linear-gradient(135deg, #ffffff 40%, #a78bfa 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .subtitle {
+      font-size: 1.15rem;
+      color: var(--muted);
+      max-width: 840px;
+      margin-bottom: 40px;
+    }
+    .stats-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      margin-bottom: 48px;
+    }
+    .stat-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      text-align: left;
+    }
+    .stat-label {
+      font-size: 0.78rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 6px;
+    }
+    .stat-value {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+    .stat-sub {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+    .asset-list {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      margin-bottom: 48px;
+    }
+    .asset-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .asset-card:hover {
+      border-color: var(--primary);
+      transform: translateY(-2px);
+    }
+    .asset-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .asset-title {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .asset-tag {
+      background: rgba(16, 185, 129, 0.15);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      color: var(--accent);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+      text-transform: uppercase;
+    }
+    .asset-desc {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 18px;
+      line-height: 1.55;
+    }
+    .maturity-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      background: rgba(0, 0, 0, 0.25);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 16px;
+      margin-bottom: 18px;
+      font-size: 0.84rem;
+    }
+    .maturity-item strong {
+      color: var(--cyan);
+      display: block;
+      margin-bottom: 2px;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .tech-stack {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+    .tech-pill {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 0.78rem;
+      color: #cbd5e1;
+    }
+    .asset-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1px solid var(--border);
+      padding-top: 16px;
+      font-size: 0.88rem;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .asset-val {
+      color: var(--gold);
+      font-weight: 700;
+    }
+    .pricing-table-container {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow-x: auto;
+      margin-bottom: 48px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      text-align: left;
+    }
+    th, td {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+    }
+    th {
+      background: rgba(15, 23, 42, 0.8);
+      font-weight: 600;
+      color: var(--muted);
+      text-transform: uppercase;
+      font-size: 0.75rem;
+      letter-spacing: 0.05em;
+    }
+    tr:last-child td { border-bottom: none; }
+    .featured-row {
+      background: rgba(139, 92, 246, 0.08);
+      font-weight: 600;
+    }
+    .terms-box {
+      background: linear-gradient(135deg, rgba(139, 92, 246, 0.12), rgba(16, 185, 129, 0.08));
+      border: 1px solid rgba(139, 92, 246, 0.3);
+      border-radius: 16px;
+      padding: 32px;
+      margin-bottom: 48px;
+    }
+    .terms-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+    .terms-item h4 {
+      color: var(--cyan);
+      font-size: 0.95rem;
+      margin-bottom: 6px;
+    }
+    .terms-item p {
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    footer {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      padding-top: 24px;
+    }
+    /* Modular Direct Checkout Section */
+    .checkout-section {
+      background: linear-gradient(180deg, rgba(30, 27, 75, 0.45) 0%, rgba(15, 23, 42, 0.9) 100%);
+      border: 1px solid rgba(139, 92, 246, 0.4);
+      border-radius: 16px;
+      padding: 32px;
+      margin-bottom: 48px;
+    }
+    .checkout-badge {
+      display: inline-block;
+      background: rgba(16, 185, 129, 0.2);
+      border: 1px solid rgba(16, 185, 129, 0.5);
+      color: var(--accent);
+      padding: 4px 12px;
+      border-radius: 9999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 12px;
+    }
+    .checkout-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-top: 24px;
+    }
+    .checkout-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: all 0.2s ease;
+    }
+    .checkout-card:hover {
+      border-color: var(--cyan);
+      transform: translateY(-2px);
+    }
+    .checkout-card.featured {
+      border-color: var(--primary);
+      background: linear-gradient(180deg, rgba(139, 92, 246, 0.12) 0%, var(--card) 100%);
+    }
+    .card-tier {
+      font-size: 0.78rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+    .card-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin: 6px 0 10px;
+      color: #fff;
+    }
+    .card-price {
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+    .card-price small {
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    .card-features {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-bottom: 20px;
+      list-style: none;
+      flex-grow: 1;
+    }
+    .card-features li {
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn-buy {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      padding: 10px 16px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+      width: 100%;
+      text-align: center;
+      transition: background 0.2s;
+    }
+    .btn-buy:hover {
+      background: var(--primary-hover);
+    }
+    .btn-buy.accent {
+      background: #059669;
+    }
+    .btn-buy.accent:hover {
+      background: #047857;
+    }
+
+    /* Web3 Checkout Modal */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0, 0, 0, 0.85);
+      backdrop-filter: blur(6px);
+      z-index: 9999;
+      justify-content: center;
+      align-items: center;
+      padding: 16px;
+    }
+    .modal-box {
+      background: #0f172a;
+      border: 1px solid rgba(139, 92, 246, 0.5);
+      border-radius: 16px;
+      max-width: 520px;
+      width: 100%;
+      padding: 28px;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.8);
+      max-height: 90vh;
+      overflow-y: auto;
+    }
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+    .modal-close {
+      background: none;
+      border: none;
+      color: var(--muted);
+      font-size: 1.5rem;
+      cursor: pointer;
+      padding: 4px;
+      line-height: 1;
+    }
+    .wallet-box {
+      background: rgba(0, 0, 0, 0.4);
+      border: 1px dashed rgba(139, 92, 246, 0.4);
+      border-radius: 8px;
+      padding: 14px;
+      margin: 16px 0;
+      font-family: monospace;
+      font-size: 0.82rem;
+      word-break: break-all;
+    }
+    .modal-input {
+      width: 100%;
+      background: rgba(0, 0, 0, 0.35);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+      color: #fff;
+      font-size: 0.88rem;
+      margin-bottom: 12px;
+    }
+    .cert-box {
+      background: rgba(0, 0, 0, 0.5);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px;
+      font-family: monospace;
+      font-size: 0.74rem;
+      white-space: pre-wrap;
+      max-height: 160px;
+      overflow-y: auto;
+      margin-top: 12px;
+      color: #cbd5e1;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <p style="margin-bottom:14px;"><a href="./" style="color:#a7f3d0;text-decoration:none;font-weight:600;">← Return to Complete Velqiris Portfolio &amp; 45-SDK Hub</a></p>
+    <div class="badge">Technical Acquisition Teaser · VELQIRIS</div>
+    <h1>Master Intellectual Property &amp; Software Portfolio</h1>
+    <p class="subtitle">
+      A specialized suite of five software assets engineered in Rust, TypeScript, and Python. Engineered with multi-venue Byzantine median consensus, Model Context Protocol integration, fail-closed payment verification gates, and DevSecOps governance. Verified by 448 passing Vitest unit tests across 124 files in the recorded local baseline.
+    </p>
+
+    <div class="stats-bar">
+      <div class="stat-card">
+        <div class="stat-label">Total Software Assets</div>
+        <div class="stat-value">5 Suites</div>
+        <div class="stat-sub">Modular or portfolio acquisition</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Local Test Suite</div>
+        <div class="stat-value">448 Tests</div>
+        <div class="stat-sub">Passing across 124 files in local baseline</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">External API Bills</div>
+        <div class="stat-value">$0 / month</div>
+        <div class="stat-sub">Sovereign exchange outcall ingestion architecture</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Transaction Governance</div>
+        <div class="stat-value">Bilateral NDA</div>
+        <div class="stat-sub">Structured data room &amp; formal purchase agreement</div>
+      </div>
+    </div>
+
+    <div class="asset-list">
+      <!-- Asset 1 -->
+      <div class="asset-card">
+        <div class="asset-header">
+          <div class="asset-title">1. VELQIRIS Sovereign Core &amp; WebGL Execution Terminal</div>
+          <div class="asset-tag">Crypto Data &amp; Trading</div>
+        </div>
+        <p class="asset-desc">
+          Market intelligence suite featuring 5 Rust canisters designed for the Internet Computer (ICP), WebAuthn passkey identity integration, and a sub-second GPU WebGL orderbook canvas (MYMSYL Engine). Designed to ingest directly from Binance, Coinbase, and OKX with Median Absolute Deviation (MAD) outlier filtering.
+        </p>
+        <div class="maturity-grid">
+          <div class="maturity-item">
+            <strong>Demonstrat Live</strong>
+            <span>Local WebGL shader canvas &amp; ICP canister local test harness</span>
+          </div>
+          <div class="maturity-item">
+            <strong>Testat Local</strong>
+            <span>448 passing Vitest unit tests across 124 files in recorded local baseline</span>
+          </div>
+          <div class="maturity-item">
+            <strong>Integrare Producție / Arhitectură</strong>
+            <span>DFINITY Rust CDK canister outcall ingestion architecture</span>
+          </div>
+        </div>
+        <div class="tech-stack">
+          <span class="tech-pill">Rust (ICP Canisters)</span>
+          <span class="tech-pill">React 19</span>
+          <span class="tech-pill">WebGL Shaders</span>
+          <span class="tech-pill">Byzantine Consensus</span>
+          <span class="tech-pill">WebAuthn Passkeys</span>
+        </div>
+        <div class="asset-footer">
+          <div>Status: <strong>448 passing Vitest unit tests across 124 files in recorded local baseline</strong></div>
+          <div class="asset-val">Canonical Terms: $3,900 Exclusive Flagship Carve-Out · $6,900 Full Portfolio Buyout · $1,999 Sovereign Core Module</div>
+        </div>
+      </div>
+
+      <!-- Asset 2 -->
+      <div class="asset-card">
+        <div class="asset-header">
+          <div class="asset-title">2. Autonomous Market Truth MCP Server (Spec 2026-07-28)</div>
+          <div class="asset-tag">AI Agent Infrastructure</div>
+        </div>
+        <p class="asset-desc">
+          Model Context Protocol (MCP) server delivering spot crypto median prices and dispersion volatility scoring to autonomous agents (Claude Desktop, Cursor, ElizaOS, LangChain) via JSON-RPC 2.0 streaming HTTP/SSE.
+        </p>
+        <div class="maturity-grid">
+          <div class="maturity-item">
+            <strong>Demonstrat Live</strong>
+            <span>Live Cloudflare Worker: <code>genesis-agent-tools.genesisagenttools.workers.dev/mcp</code> · Official MCP Registry v1.0.2</span>
+          </div>
+          <div class="maturity-item">
+            <strong>Testat Local</strong>
+            <span>JSON-RPC 2.0 streaming SSE verification harness</span>
+          </div>
+          <div class="maturity-item">
+            <strong>Registry Status</strong>
+            <span>Listed on Glama (100% Profile, Tool Quality A) &amp; mcptry (90/100)</span>
+          </div>
+        </div>
+        <div class="tech-stack">
+          <span class="tech-pill">Model Context Protocol (2026-07-28)</span>
+          <span class="tech-pill">JSON-RPC 2.0</span>
+          <span class="tech-pill">Streamable HTTP / SSE</span>
+          <span class="tech-pill">Official MCP Registry v1.0.2</span>
+        </div>
+        <div class="asset-footer">
+          <div>Public Showcase: <strong>Official MCP Registry v1.0.2, Glama &amp; mcptry</strong></div>
+          <div class="asset-val">Canonical Terms: 0.005 USDC/call x402 API · $49 Base USDC Module · $3,900 Single Flagship</div>
+        </div>
+      </div>
+
+      <!-- Asset 3 -->
+      <div class="asset-card">
+        <div class="asset-header">
+          <div class="asset-title">3. FinTech Evidence Gate &amp; Smart Settlement Layer</div>
+          <div class="asset-tag">Agentic Payments &amp; Governance</div>
+        </div>
+        <p class="asset-desc">
+          Cryptographic order validation and anti-hallucination settlement gate built for AI agents making real purchases. Integrates PayPal Sandbox REST APIs and Base network x402 micro-payment testnet channel bounds check verification.
+        </p>
+        <div class="maturity-grid">
+          <div class="maturity-item">
+            <strong>Integrare Sandbox</strong>
+            <span>PayPal Sandbox REST APIs order and checkout flow</span>
+          </div>
+          <div class="maturity-item">
+            <strong>Pachet sursă testat</strong>
+            <span>Base x402 payment requirements and fail-closed bounds checking</span>
+          </div>
+          <div class="maturity-item">
+            <strong>Mecanism Securitate</strong>
+            <span>Fail-closed cryptographic invariant bounds enforcement</span>
+          </div>
+        </div>
+        <div class="tech-stack">
+          <span class="tech-pill">PayPal Sandbox REST API</span>
+          <span class="tech-pill">Base x402 Protocol</span>
+          <span class="tech-pill">Cryptographic Invariant Gate</span>
+          <span class="tech-pill">Automated Webhooks</span>
+        </div>
+        <div class="asset-footer">
+          <div>Enforcement: <strong>Fail-closed cryptographic invariant verification</strong></div>
+          <div class="asset-val">Canonical Terms: $149 Base USDC Module · $1,499 White-Label · $3,900 Single Flagship</div>
+        </div>
+      </div>
+
+      <!-- Asset 4 -->
+      <div class="asset-card">
+        <div class="asset-header">
+          <div class="asset-title">4. Enterprise CI/CD Security &amp; Invariant Control Flow</div>
+          <div class="asset-tag">DevSecOps &amp; Supply Chain</div>
+        </div>
+        <p class="asset-desc">
+          Automated security invariant governance and cryptographic attestation suite embedded directly into GitLab CI/CD pipelines. Audits pipeline steps, prevents supply-chain tampering, and publishes verifiable release attestations.
+        </p>
+        <div class="maturity-grid">
+          <div class="maturity-item">
+            <strong>Demonstrat Live</strong>
+            <span>Verified on GitLab SaaS shared runners (Pipeline #2928357831 passing)</span>
+          </div>
+          <div class="maturity-item">
+            <strong>Testat Local</strong>
+            <span>Python cryptographic attestation generator &amp; policy auditor</span>
+          </div>
+          <div class="maturity-item">
+            <strong>Pipeline Coverage</strong>
+            <span>Multi-stage audit: secret gating, invariant check, MR review, dashboard</span>
+          </div>
+        </div>
+        <div class="tech-stack">
+          <span class="tech-pill">GitLab CI/CD Native</span>
+          <span class="tech-pill">Supply-Chain Attestation</span>
+          <span class="tech-pill">Multi-Stage Runner Audit</span>
+          <span class="tech-pill">GitLab Pages Dashboard</span>
+        </div>
+        <div class="asset-footer">
+          <div>Verification: <strong>Pipeline #2928357831 Pass across 4 stages</strong></div>
+          <div class="asset-val">Canonical Terms: $149 Base USDC Module · $1,499 White-Label · $3,900 Single Flagship</div>
+        </div>
+      </div>
+
+      <!-- Asset 5 -->
+      <div class="asset-card">
+        <div class="asset-header">
+          <div class="asset-title">5. Telegram Autonomous Signal Engine &amp; Whop Gatekeeper</div>
+          <div class="asset-tag">Algorithmic Community SaaS</div>
+        </div>
+        <p class="asset-desc">
+          Commercial alert formatting engine and subscription gatekeeper for Telegram. Formats algorithmic alerts and manages subscriber access lifecycles through signed Whop Subscription Management webhooks.
+        </p>
+        <div class="maturity-grid">
+          <div class="maturity-item">
+            <strong>Integrare Sandbox / Webhooks</strong>
+            <span>Whop Subscription Management webhooks for access provisioning/revocation</span>
+          </div>
+          <div class="maturity-item">
+            <strong>Pachet sursă testat</strong>
+            <span>Async Python Telegram bot engine with bounded local subscriber state</span>
+          </div>
+          <div class="maturity-item">
+            <strong>Mecanism Operare</strong>
+            <span>Deduplication guard and idempotent subscriber lifecycle handlers</span>
+          </div>
+        </div>
+        <div class="tech-stack">
+          <span class="tech-pill">Python Async Bot Engine</span>
+          <span class="tech-pill">Whop API &amp; Webhooks</span>
+          <span class="tech-pill">Automated Access Lifecycle</span>
+          <span class="tech-pill">Deduplication Guard</span>
+        </div>
+        <div class="asset-footer">
+          <div>Monetization Scope: <strong>Verified source package; buyer supplies external account credentials</strong></div>
+          <div class="asset-val">Canonical Terms: $99 Base USDC Module · $1,499 White-Label · $3,900 Single Flagship</div>
+        </div>
+      </div>
+    <!-- Modular Direct Checkout Section -->
+    <div class="checkout-section">
+      <div class="checkout-badge">✓ Secure Base USDC Checkout · On-chain Verification</div>
+      <h2 style="font-size: 1.8rem; font-weight: 800; color: #fff; margin-bottom: 8px;">Modular Source Code Acquisition</h2>
+      <div style="background: rgba(16, 185, 129, 0.10); border: 1px solid rgba(16, 185, 129, 0.35); border-radius: 8px; padding: 14px 18px; margin-bottom: 24px; color: #a7f3d0; font-size: 0.92rem; line-height: 1.5;">
+        <strong>Self-service delivery is bound to the payer wallet and verified directly on Base.</strong><br>
+        The only authorized recipient is <code>0xC6F86e170411182114FcCdb28793dC76B5e8D144</code>. Never transfer on another network or to another address.
+      </div>
+
+      <div class="checkout-grid" id="product-checkout-grid" aria-live="polite">
+        <div class="checkout-card"><div><div class="card-title">Loading verified catalog…</div></div></div>
+      </div>
+      <p style="color:var(--muted);font-size:.82rem;margin-top:18px;">Each purchase is a non-exclusive source-code license. External API accounts, credentials and hosting are supplied by the buyer. Exclusive IP assignment remains available only through a signed agreement and escrow.</p>
+    </div>
+
+    <h2 style="font-size: 1.6rem; font-weight: 700; margin-bottom: 16px;">💼 Acquisition Structures &amp; Indicative Pricing</h2>
+    <div class="pricing-table-container">
+      <table>
+        <thead>
+          <tr>
+            <th>Acquisition Structure</th>
+            <th>Included Software Assets</th>
+            <th>Maturity / Verification Level</th>
+            <th>Indicative Asking / Reserve Price</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Modular Single Asset Sale</strong></td>
+            <td>Single Asset (e.g. Market Truth MCP Server)</td>
+            <td>Spec 2026-07-28 compliant live Netlify endpoint</td>
+            <td>$49 USDC (Market Truth MCP Developer License)</td>
+          </tr>
+          <tr>
+            <td><strong>Verified Modular Source Products</strong></td>
+            <td>Heatmap, consensus, payment gate, CI/CD, subscriber gate and specialist agents</td>
+            <td>Tested source archives with wallet-bound automated fulfillment</td>
+            <td>99–399 USDC per module</td>
+          </tr>
+          <tr class="featured-row">
+            <td><strong>Full Platform IP Buyout (Reserve)</strong></td>
+            <td>Full repositories, 5 canisters, frontend, APA &amp; 14-day technical onboarding</td>
+            <td>Complete software portfolio &amp; IP assignment</td>
+            <td><strong>$1,499 White-Label · $3,900 Flagship · $6,900 Complete Buyout (Base USDC / No-KYC Escrow)</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="color: var(--muted); font-size: 0.88rem; margin-top: -32px; margin-bottom: 48px;">
+      *All figures represent indicative Seller Asking Ranges subject to technical due diligence, commercial scoping, and bilateral negotiation. A single definitive transaction agreement will govern final terms.
+    </p>
+
+    <div class="terms-box">
+      <h3 style="color: var(--text); font-size: 1.3rem;">Institutional Acquisition &amp; Due Diligence Protocol</h3>
+      <p style="color: var(--muted); margin-top: 6px; font-size: 0.95rem;">
+        Professional governance process for prospective institutional buyers and authorized advisory partners.
+      </p>
+      <div class="terms-grid">
+        <div class="terms-item">
+          <h4>Mutual Non-Disclosure Agreement</h4>
+          <p>Confidential source code repositories and technical architecture blueprints are disclosed strictly under a standard mutual NDA.</p>
+        </div>
+        <div class="terms-item">
+          <h4>Structured Virtual Data Room</h4>
+          <p>Qualified parties receive access to verified test suites, software bill of materials (SBOM), dependency manifests, and architectural documentation.</p>
+        </div>
+        <div class="terms-item">
+          <h4>Definitive Asset Purchase Agreement</h4>
+          <p>Transactions close under formal bilateral Asset Purchase Agreements with verified escrow settlement and clean technical handover.</p>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p>Issued by <strong>VELQIRIS</strong> · October 2026</p>
+      <p style="margin-top: 6px; font-size: 0.82rem;">Confidential Inquiries &amp; NDA Requests: <code>chitara.trading@proton.me</code></p>
+  <!-- Web3 Direct Checkout Modal -->
+  <div id="checkout-modal" class="modal-backdrop" onclick="closeCheckoutOnBackdrop(event)">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="modal-item-title" style="color: #fff; font-size: 1.25rem;">Modular Checkout</h3>
+        <button class="modal-close" onclick="closeCheckout()">&times;</button>
+      </div>
+
+      <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 12px;">
+        <span style="color: var(--muted); font-size: 0.9rem;">Amount Due:</span>
+        <span id="modal-item-price" style="font-size: 1.5rem; font-weight: 800; color: var(--accent);">$49 USDC</span>
+      </div>
+
+      <div style="background: rgba(139, 92, 246, 0.1); border: 1px solid rgba(139, 92, 246, 0.3); border-radius: 8px; padding: 10px 14px; font-size: 0.82rem; margin-bottom: 12px;">
+        <div style="display: flex; justify-content: space-between; margin-bottom: 4px;">
+          <span>Network: <strong>BASE (Chain ID: 8453)</strong></span>
+          <span>Asset: <strong>USDC (Native)</strong></span>
+        </div>
+        <div style="color: var(--muted); font-size: 0.76rem;" id="order-ref-display">Order Nonce: Initializing...</div>
+      </div>
+
+      <div style="font-size: 0.82rem; color: var(--muted); margin-bottom: 6px;">Authorized Treasury Wallet:</div>
+      <div class="wallet-box" id="wallet-address-text">0xC6F86e170411182114FcCdb28793dC76B5e8D144</div>
+
+      <div style="background: rgba(16, 185, 129, 0.08); border: 1px solid rgba(16, 185, 129, 0.25); border-radius: 8px; padding: 12px; margin-bottom: 16px;">
+        <div style="font-size: 0.86rem; font-weight: 700; margin-bottom: 4px;">Pay with a browser Web3 wallet</div>
+        <p style="color: var(--muted); font-size: 0.78rem; margin-bottom: 10px;">Your connected Base account is detected automatically and bound to the signed order. No address entry is required.</p>
+        <button id="web3-pay-btn" class="btn-buy" style="font-size: 0.84rem; padding: 9px 12px;" onclick="payWithWeb3()">Connect Wallet &amp; Pay with Web3</button>
+      </div>
+
+      <div style="font-size: 0.86rem; font-weight: 700; margin-bottom: 4px;">Pay manually from a mobile or desktop wallet</div>
+      <label for="buyer-wallet-input" style="font-size: 0.78rem; color: var(--muted); display: block; margin-bottom: 6px;">If paying from an app such as Exodus or Coinbase Wallet, enter the exact Base address you will send from so the on-chain proof can be matched to your order.</label>
+      <input type="text" id="buyer-wallet-input" class="modal-input" placeholder="0x... exact Base address that will send USDC" autocomplete="off" spellcheck="false">
+      <button id="create-order-btn" class="btn-buy" style="background: #334155; margin-bottom: 10px;" onclick="createSecureOrder()">Create Manual Payment Order</button>
+
+      <div style="display: flex; gap: 8px; margin-bottom: 20px;">
+        <button id="copy-btn" class="btn-buy" style="background: #334155; font-size: 0.82rem; padding: 8px 12px;" onclick="copyWalletAddress()">Copy Exodus Payment Address</button>
+      </div>
+
+      <hr style="border: 0; border-top: 1px solid var(--border); margin: 20px 0;">
+
+      <h4 style="font-size: 0.95rem; margin-bottom: 8px; color: #fff;">Verify Base Settlement &amp; Instant License</h4>
+      <p style="color: var(--muted); font-size: 0.8rem; margin-bottom: 12px;">
+        Enter your Base transaction hash below for cryptographic on-chain verification and signed download token issuance.
+      </p>
+
+      <input type="text" id="tx-hash-input" class="modal-input" placeholder="Transaction Hash (0x... 66 chars)">
+      <input type="email" id="buyer-email-input" class="modal-input" placeholder="Your Delivery Email (optional)">
+
+      <button id="verify-fulfill-btn" class="btn-buy accent" onclick="verifyAndFulfill()">3. Verify On-Chain &amp; Download</button>
+
+      <div id="fulfillment-error" style="display: none; margin-top: 14px; background: rgba(239, 68, 68, 0.15); border: 1px solid #ef4444; border-radius: 8px; padding: 12px; color: #fca5a5; font-size: 0.82rem; line-height: 1.4;"></div>
+
+      <div id="fulfillment-result" style="display: none; margin-top: 16px;">
+        <div style="background: rgba(16, 185, 129, 0.15); border: 1px solid var(--accent); border-radius: 8px; padding: 12px; margin-bottom: 12px;">
+          <div style="color: var(--accent); font-weight: 700; font-size: 0.9rem;">✓ Settlement Verified On-Chain</div>
+          <div id="license-id-display" style="font-size: 0.78rem; font-family: monospace; color: #fff; margin-top: 4px;"></div>
+          <a id="download-link-btn" href="#" class="btn-buy" style="display: inline-block; text-decoration: none; margin-top: 10px; background: #059669; text-align: center;">📦 Download Source Package (.zip)</a>
+        </div>
+        <div class="cert-box" id="license-cert-display"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const TREASURY_WALLET = '0xC6F86e170411182114FcCdb28793dC76B5e8D144';
+    const BASE_USDC_CONTRACT = '0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913';
+    const BASE_CHAIN_ID = '0x2105'; // 8453
+
+    const PACKAGES = Object.create(null);
+    let catalogReady;
+
+    function renderCatalog(products) {
+      const grid = document.getElementById('product-checkout-grid');
+      grid.replaceChildren();
+      for (const product of products) {
+        const card = document.createElement('div');
+        card.className = 'checkout-card';
+        const body = document.createElement('div');
+        const tier = document.createElement('div');
+        tier.className = 'card-tier';
+        tier.textContent = 'Verified source package · Instant delivery';
+        const title = document.createElement('div');
+        title.className = 'card-title';
+        title.textContent = product.title;
+        const price = document.createElement('div');
+        price.className = 'card-price';
+        price.textContent = `$${product.priceUsdc} USDC`;
+        const features = document.createElement('ul');
+        features.className = 'card-features';
+        for (const text of [product.description, 'Wallet-bound Base settlement', 'Signed license and source archive', 'Immediate download after confirmation']) {
+          const item = document.createElement('li');
+          item.textContent = `✓ ${text}`;
+          features.appendChild(item);
+        }
+        const button = document.createElement('button');
+        button.className = 'btn-buy';
+        button.textContent = `Buy securely · ${product.priceUsdc} USDC`;
+        button.addEventListener('click', () => openCheckout(product.sku, product.title, product.priceUsdc));
+        body.append(tier, title, price, features);
+        card.append(body, button);
+        grid.appendChild(card);
+      }
+    }
+
+    const API_BASE = (window.location.hostname.endsWith('netlify.app') || window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')
+      ? ''
+      : 'https://velqiris-acquisition.netlify.app';
+
+    async function loadCatalog() {
+      const response = await fetch(`${API_BASE}/.netlify/functions/catalog`, { headers: { Accept: 'application/json' } });
+      const data = await response.json();
+      if (!response.ok || !data.ok || !Array.isArray(data.products)) throw new Error('Verified product catalog is unavailable.');
+      if (data.network?.chainId !== 8453 || data.settlement?.wallet?.toLowerCase() !== TREASURY_WALLET.toLowerCase() || data.settlement?.contract?.toLowerCase() !== BASE_USDC_CONTRACT.toLowerCase()) {
+        throw new Error('Catalog settlement invariant mismatch. Checkout disabled.');
+      }
+      for (const product of data.products) {
+        if (!/^[a-z0-9_]+$/.test(product.sku) || !Number.isSafeInteger(product.priceUsdc) || product.priceUsdc <= 0) throw new Error('Catalog contains an invalid product.');
+        PACKAGES[product.sku] = { title: product.title, price: product.priceUsdc };
+      }
+      renderCatalog(data.products);
+    }
+
+    catalogReady = loadCatalog().catch((error) => {
+      const grid = document.getElementById('product-checkout-grid');
+      grid.textContent = `Checkout unavailable: ${error.message}`;
+      throw error;
+    });
+
+    let currentItemKey = 'mcp_server';
+    let currentOrderId = null;
+
+    async function openCheckout(itemKey, title, price) {
+      await catalogReady;
+      if (!Object.prototype.hasOwnProperty.call(PACKAGES, itemKey)) {
+        alert('This item is not available for automated checkout. Request a written proposal instead.');
+        return;
+      }
+      currentItemKey = itemKey;
+      currentOrderId = null;
+      document.getElementById('modal-item-title').innerText = title;
+      document.getElementById('modal-item-price').innerText = '$' + price + ' USDC';
+      document.getElementById('order-ref-display').innerText = 'Order: create a wallet-bound order before transferring USDC';
+      document.getElementById('buyer-wallet-input').value = '';
+      document.getElementById('tx-hash-input').value = '';
+      document.getElementById('create-order-btn').innerText = 'Create Manual Payment Order';
+      document.getElementById('web3-pay-btn').innerText = 'Connect Wallet & Pay with Web3';
+      document.getElementById('fulfillment-error').style.display = 'none';
+      document.getElementById('fulfillment-result').style.display = 'none';
+      document.getElementById('checkout-modal').style.display = 'flex';
+
+      if (typeof window.ethereum !== 'undefined' && window.ethereum.request) {
+        window.ethereum.request({ method: 'eth_accounts' })
+          .then((accounts) => {
+            if (Array.isArray(accounts) && accounts[0] && /^0x[a-fA-F0-9]{40}$/.test(accounts[0])) {
+              const input = document.getElementById('buyer-wallet-input');
+              if (input && !input.value) {
+                input.value = accounts[0];
+                document.getElementById('order-ref-display').innerText = 'Detected wallet · ' + accounts[0].slice(0, 6) + '…' + accounts[0].slice(-4);
+              }
+            }
+          })
+          .catch(() => {});
+      }
+    }
+
+    async function createSecureOrder(walletOverride) {
+      const walletInput = document.getElementById('buyer-wallet-input');
+      const buyerWallet = (walletOverride || walletInput.value).trim();
+      const errBox = document.getElementById('fulfillment-error');
+      const button = document.getElementById('create-order-btn');
+      errBox.style.display = 'none';
+
+      if (!/^0x[a-fA-F0-9]{40}$/.test(buyerWallet)) {
+        errBox.innerText = 'Enter the exact Base wallet that will send the USDC payment.';
+        errBox.style.display = 'block';
+        return null;
+      }
+
+      walletInput.value = buyerWallet;
+      button.disabled = true;
+      button.innerText = 'Creating signed order...';
+      try {
+        const response = await fetch(`${API_BASE}/.netlify/functions/order`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ sku: currentItemKey, buyerWallet })
+        });
+        const data = await response.json();
+        if (!response.ok || !data.ok) throw new Error(data.message || data.error || 'Order creation failed');
+        if (data.settlementWallet.toLowerCase() !== TREASURY_WALLET.toLowerCase() || data.chainId !== 8453) {
+          throw new Error('Settlement invariant mismatch. Payment was blocked.');
+        }
+        currentOrderId = data.orderId;
+        document.getElementById('order-ref-display').innerText = 'Order ready · valid for 60 minutes · ' + data.orderId.slice(0, 28) + '…';
+        button.innerText = '✓ Secure Order Ready';
+        return data;
+      } catch (error) {
+        currentOrderId = null;
+        errBox.innerText = 'Order creation failed: ' + error.message;
+        errBox.style.display = 'block';
+        button.innerText = 'Create Manual Payment Order';
+        return null;
+      } finally {
+        button.disabled = false;
+      }
+    }
+
+    function closeCheckout() {
+      document.getElementById('checkout-modal').style.display = 'none';
+    }
+
+    function closeCheckoutOnBackdrop(e) {
+      if (e.target.id === 'checkout-modal') closeCheckout();
+    }
+
+    function copyWalletAddress() {
+      if (!currentOrderId) {
+        alert('Create the secure wallet-bound order before copying the payment address.');
+        return;
+      }
+      navigator.clipboard.writeText(TREASURY_WALLET).then(() => {
+        const btn = document.getElementById('copy-btn');
+        btn.innerText = '✓ Copied!';
+        setTimeout(() => { btn.innerText = 'Copy Exodus Payment Address'; }, 2500);
+      });
+    }
+
+    async function payWithWeb3() {
+      if (typeof window.ethereum === 'undefined') {
+        alert('No Web3 wallet detected. Please transfer ' + (PACKAGES[currentItemKey]?.price || 49) + ' USDC on Base directly to: ' + TREASURY_WALLET);
+        return;
+      }
+      try {
+        const btn = document.getElementById('web3-pay-btn');
+        btn.innerText = 'Connecting...';
+
+        const accounts = await window.ethereum.request({ method: 'eth_requestAccounts' });
+        const from = Array.isArray(accounts) ? accounts[0] : null;
+        if (!/^0x[a-fA-F0-9]{40}$/.test(from || '')) throw new Error('The connected wallet did not return a valid Base account.');
+        const order = await createSecureOrder(from);
+        if (!order) throw new Error('A secure wallet-bound order could not be created.');
+
+        try {
+          await window.ethereum.request({
+            method: 'wallet_switchEthereumChain',
+            params: [{ chainId: BASE_CHAIN_ID }]
+          });
+        } catch (switchError) {
+          if (switchError.code === 4902) {
+            await window.ethereum.request({
+              method: 'wallet_addEthereumChain',
+              params: [{
+                chainId: BASE_CHAIN_ID,
+                chainName: 'Base Mainnet',
+                nativeCurrency: { name: 'ETH', symbol: 'ETH', decimals: 18 },
+                rpcUrls: ['https://mainnet.base.org'],
+                blockExplorerUrls: ['https://basescan.org']
+              }]
+            });
+          }
+        }
+
+        const pkg = PACKAGES[currentItemKey];
+        const toClean = TREASURY_WALLET.replace('0x', '').toLowerCase().padStart(64, '0');
+        const amountAtomic = (BigInt(pkg.price) * BigInt(1000000)).toString(16).padStart(64, '0');
+        const data = '0xa9059cbb' + toClean + amountAtomic;
+
+        btn.innerText = 'Confirm in Wallet...';
+        const txHash = await window.ethereum.request({
+          method: 'eth_sendTransaction',
+          params: [{
+            from: from,
+            to: BASE_USDC_CONTRACT,
+            data: data
+          }]
+        });
+
+        btn.innerText = 'Sent · waiting for confirmations';
+        document.getElementById('tx-hash-input').value = txHash;
+        setTimeout(verifyAndFulfill, 5000);
+      } catch (err) {
+        alert('Transaction cancelled or failed: ' + (err.message || err));
+        document.getElementById('web3-pay-btn').innerText = 'Connect Wallet & Pay with Web3';
+      }
+    }
+
+    async function verifyAndFulfill() {
+      const txHash = document.getElementById('tx-hash-input').value.trim();
+      const buyerEmail = document.getElementById('buyer-email-input').value.trim();
+      const btn = document.getElementById('verify-fulfill-btn');
+      const errBox = document.getElementById('fulfillment-error');
+      const resultBox = document.getElementById('fulfillment-result');
+
+      errBox.style.display = 'none';
+      resultBox.style.display = 'none';
+
+      if (!currentOrderId) {
+        errBox.innerText = '❌ Missing Order Session. Please close the modal and click Buy Now again.';
+        errBox.style.display = 'block';
+        return;
+      }
+
+      if (!txHash || !/^0x[a-fA-F0-9]{64}$/.test(txHash)) {
+        errBox.innerText = '❌ Invalid Transaction Hash. Must be a valid 66-character Base transaction hash starting with 0x.';
+        errBox.style.display = 'block';
+        return;
+      }
+
+      btn.innerText = 'Verifying Base On-Chain Settlement...';
+      btn.disabled = true;
+
+      try {
+        const res = await fetch(`${API_BASE}/.netlify/functions/fulfill`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            orderId: currentOrderId,
+            txHash: txHash,
+            buyerEmail: buyerEmail
+          })
+        });
+
+        const data = await res.json();
+
+        if (res.ok && data.ok) {
+          document.getElementById('license-id-display').innerText = 'License: ' + data.licenseId;
+          const dlBtn = document.getElementById('download-link-btn');
+          dlBtn.href = data.downloadUrl;
+          dlBtn.innerText = '📦 Download ' + data.packageName + ' (Signed Link)';
+          document.getElementById('license-cert-display').innerText = data.certificate;
+          resultBox.style.display = 'block';
+        } else {
+          errBox.innerText = '❌ Settlement Verification Rejected: ' + (data.message || data.error || 'Transaction could not be verified on Base mainnet.');
+          errBox.style.display = 'block';
+        }
+      } catch (e) {
+        errBox.innerText = '❌ Network error communicating with verification server: ' + e.message;
+        errBox.style.display = 'block';
+      } finally {
+        btn.innerText = '3. Verify On-Chain & Download';
+        btn.disabled = false;
+      }
+    }
+  </script>
+</body>
+</html>

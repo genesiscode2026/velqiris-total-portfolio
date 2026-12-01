@@ -1,0 +1,1103 @@
+{
+  "generated_at": "2026-09-17T13:01:55.250833+00:00",
+  "seller": "genesiscode2026",
+  "storefronts": {
+    "gitbuyer": "https://gitbuyer.com/r/genesiscode2026",
+    "x402": "https://x402git.com/genesiscode2026"
+  },
+  "total_unique_products": 45,
+  "total_sales_listings": 90,
+  "total_list_price_usd": 5455,
+  "payout": {
+    "asset": "USDC",
+    "network": "BASE",
+    "address": "0xC6F86e170411182114FcCdb28793dC76B5e8D144"
+  },
+  "paid_source_exposed": false,
+  "products": [
+    {
+      "name": "Agent Workspace Guard SDK",
+      "repo": "agent-workspace-guard-sdk",
+      "language": "JavaScript",
+      "price_usd": 149,
+      "update_price_usd": 39,
+      "category": "AI Agent Security",
+      "summary": "In-process filesystem confinement and command-policy guardrails for autonomous coding agents.",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/agent-workspace-guard-sdk",
+          "price_usd": 149,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/agent-workspace-guard-sdk",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/agent-workspace-guard-sdk",
+          "price_usd": 149,
+          "update_price_usd": 39,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "Forecast-Aware Financial Charting",
+      "repo": "forecast-aware-financial-charting",
+      "language": "JavaScript",
+      "price_usd": 99,
+      "update_price_usd": 19,
+      "category": "Financial Data Visualization",
+      "summary": "White-label HTML5 Canvas financial charting with forecast horizons and native quantile uncertainty visualization.",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/forecast-aware-financial-charting",
+          "price_usd": 99,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/forecast-aware-financial-charting",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/forecast-aware-financial-charting",
+          "price_usd": 99,
+          "update_price_usd": 19,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "Prediction Audit Calibration Ledger",
+      "repo": "prediction-audit-calibration-ledger",
+      "language": "Python",
+      "price_usd": 99,
+      "update_price_usd": 19,
+      "category": "Quant Research",
+      "summary": "Tamper-evident forecast recording, SHA-256 commitment verification and Brier-score calibration for models and agents.",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/prediction-audit-calibration-ledger",
+          "price_usd": 99,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/prediction-audit-calibration-ledger",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/prediction-audit-calibration-ledger",
+          "price_usd": 99,
+          "update_price_usd": 19,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "ICP Multi-Exchange Price Oracle",
+      "repo": "icp-multi-exchange-price-oracle",
+      "language": "Rust",
+      "price_usd": 249,
+      "update_price_usd": 59,
+      "category": "ICP / Market Data",
+      "summary": "Rust/ICP multi-exchange price oracle with Binance, Coinbase and OKX HTTPS outcalls, provenance and validation safeguards.",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/icp-multi-exchange-price-oracle",
+          "price_usd": 249,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/icp-multi-exchange-price-oracle",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/icp-multi-exchange-price-oracle",
+          "price_usd": 249,
+          "update_price_usd": 59,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "Verifiable Delivery Packager",
+      "repo": "verifiable-delivery-packager",
+      "language": "JavaScript",
+      "price_usd": 79,
+      "update_price_usd": 15,
+      "category": "Developer Workflow",
+      "summary": "Deterministic software-delivery packaging with integrity manifests, executable-bit auditing and cryptographic review receipts.",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/verifiable-delivery-packager",
+          "price_usd": 79,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/verifiable-delivery-packager",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/verifiable-delivery-packager",
+          "price_usd": 79,
+          "update_price_usd": 15,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "Local-First Privacy Encryption SDK",
+      "repo": "local-first-privacy-encryption-sdk",
+      "language": "JavaScript",
+      "price_usd": 149,
+      "update_price_usd": 39,
+      "category": "Privacy / Local-First",
+      "summary": "Native Web Crypto encryption, portable encrypted backups and local-first search for browser and Node.js applications.",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/local-first-privacy-encryption-sdk",
+          "price_usd": 149,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/local-first-privacy-encryption-sdk",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/local-first-privacy-encryption-sdk",
+          "price_usd": 149,
+          "update_price_usd": 39,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "Point-in-Time Quant Validator",
+      "repo": "point-in-time-quant-validator",
+      "language": "Python",
+      "price_usd": 129,
+      "update_price_usd": 29,
+      "category": "Quant Research",
+      "summary": "Zero-dependency purged walk-forward splitting and leakage audit for point-in-time validation.",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/point-in-time-quant-validator",
+          "price_usd": 129,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/point-in-time-quant-validator",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/point-in-time-quant-validator",
+          "price_usd": 129,
+          "update_price_usd": 29,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "ICP RBAC Canister Kit",
+      "repo": "icp-rbac-canister-kit",
+      "language": "Rust",
+      "price_usd": 149,
+      "update_price_usd": 39,
+      "category": "ICP Infrastructure",
+      "summary": "Production-grade Role-Based Access Control (RBAC) canister infrastructure and audit trail for the Internet Computer.",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/icp-rbac-canister-kit",
+          "price_usd": 149,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/icp-rbac-canister-kit",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/icp-rbac-canister-kit",
+          "price_usd": 149,
+          "update_price_usd": 39,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "Local Durable Workflow Engine",
+      "repo": "local-durable-workflow-engine",
+      "language": "JavaScript",
+      "price_usd": 119,
+      "update_price_usd": 29,
+      "category": "Developer Workflow",
+      "summary": "Zero-cloud durable state machine, persistent action queue, and tamper-evident audit ledger for local AI agents.",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/local-durable-workflow-engine",
+          "price_usd": 119,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/local-durable-workflow-engine",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/local-durable-workflow-engine",
+          "price_usd": 119,
+          "update_price_usd": 29,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "AI Agent Red-Team Benchmark Lab",
+      "repo": "ai-agent-redteam-benchmark-lab",
+      "language": "JavaScript",
+      "price_usd": 199,
+      "update_price_usd": 49,
+      "category": "AI Agent Security",
+      "summary": "Adversarial containment and security evaluation suite for AI agents.",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/ai-agent-redteam-benchmark-lab",
+          "price_usd": 199,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/ai-agent-redteam-benchmark-lab",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/ai-agent-redteam-benchmark-lab",
+          "price_usd": 199,
+          "update_price_usd": 49,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "Agent Operations Control Room SDK",
+      "repo": "agent-operations-control-room-sdk",
+      "language": "JavaScript",
+      "price_usd": 149,
+      "update_price_usd": 39,
+      "category": "AI Agent Security",
+      "summary": "Real-time event bus, state inspection and pause/resume controls for agent operations.",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/agent-operations-control-room-sdk",
+          "price_usd": 149,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/agent-operations-control-room-sdk",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/agent-operations-control-room-sdk",
+          "price_usd": 149,
+          "update_price_usd": 39,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "Durable Deal Workflow SDK",
+      "repo": "durable-deal-workflow-sdk",
+      "language": "JavaScript",
+      "price_usd": 129,
+      "update_price_usd": 29,
+      "category": "Developer Workflow",
+      "summary": "Cryptographically auditable finite-state machine for deal progression and approvals.",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/durable-deal-workflow-sdk",
+          "price_usd": 129,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/durable-deal-workflow-sdk",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/durable-deal-workflow-sdk",
+          "price_usd": 129,
+          "update_price_usd": 29,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "Quant Walk-Forward Engine",
+      "repo": "quant-walk-forward-engine",
+      "language": "Python",
+      "price_usd": 249,
+      "update_price_usd": 59,
+      "category": "Quant Research",
+      "summary": "Purged cross-validation and embargo time-series backtesting for walk-forward optimization.",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/quant-walk-forward-engine",
+          "price_usd": 249,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/quant-walk-forward-engine",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/quant-walk-forward-engine",
+          "price_usd": 249,
+          "update_price_usd": 59,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "Institutional Financial Scanner UI",
+      "repo": "institutional-financial-scanner-ui",
+      "language": "JavaScript",
+      "price_usd": 199,
+      "update_price_usd": 49,
+      "category": "Financial Data Visualization",
+      "summary": "Virtualized sorting, volatility heatmaps and data adapters for institutional scanning.",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/institutional-financial-scanner-ui",
+          "price_usd": 199,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/institutional-financial-scanner-ui",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/institutional-financial-scanner-ui",
+          "price_usd": 199,
+          "update_price_usd": 49,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "MCP Agent Security Gateway",
+      "repo": "mcp-agent-security-gateway",
+      "language": "JavaScript",
+      "price_usd": 149,
+      "update_price_usd": 39,
+      "category": "AI Agent Security",
+      "summary": "Fail-closed JSON-RPC tool-call policy middleware for AI agents.",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/mcp-agent-security-gateway",
+          "price_usd": 149,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/mcp-agent-security-gateway",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/mcp-agent-security-gateway",
+          "price_usd": 149,
+          "update_price_usd": 39,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "AI Agent Assurance Suite",
+      "repo": "ai-agent-assurance-suite",
+      "language": "JavaScript",
+      "price_usd": 449,
+      "update_price_usd": 99,
+      "category": "AI Agent Security",
+      "summary": "Integrated runtime sandboxing, adversarial benchmarking and packaging pipeline.",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/ai-agent-assurance-suite",
+          "price_usd": 449,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/ai-agent-assurance-suite",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/ai-agent-assurance-suite",
+          "price_usd": 449,
+          "update_price_usd": 99,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "Reproducible Quant Research Suite",
+      "repo": "reproducible-quant-research-suite",
+      "language": "Python",
+      "price_usd": 549,
+      "update_price_usd": 129,
+      "category": "Quant Research",
+      "summary": "Integrated temporal validation, walk-forward testing and forecast calibration.",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/reproducible-quant-research-suite",
+          "price_usd": 549,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/reproducible-quant-research-suite",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/reproducible-quant-research-suite",
+          "price_usd": 549,
+          "update_price_usd": 129,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "Safe Agent Engineering Suite",
+      "repo": "safe-agent-engineering-suite",
+      "language": "JavaScript",
+      "price_usd": 199,
+      "update_price_usd": 49,
+      "category": "AI Agent Security",
+      "summary": "Integrated agent workspace guardrails and verifiable software-delivery pipeline for autonomous coding workflows.",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/safe-agent-engineering-suite",
+          "price_usd": 199,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/safe-agent-engineering-suite",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/safe-agent-engineering-suite",
+          "price_usd": 199,
+          "update_price_usd": 49,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "Forecast Quant Verification Suite",
+      "repo": "forecast-quant-verification-suite",
+      "language": "JavaScript",
+      "price_usd": 169,
+      "update_price_usd": 39,
+      "category": "Quant Research",
+      "summary": "Integrated forecast visualization, tamper-evident prediction commitments and probabilistic calibration tooling.",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/forecast-quant-verification-suite",
+          "price_usd": 169,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/forecast-quant-verification-suite",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/forecast-quant-verification-suite",
+          "price_usd": 169,
+          "update_price_usd": 39,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "Candid Compatibility Detector",
+      "repo": "candid-compatibility-detector",
+      "language": "Python",
+      "price_usd": 149,
+      "update_price_usd": 39,
+      "category": "ICP Infrastructure",
+      "summary": "Detects breaking changes and compatibility issues across Candid interfaces for the Internet Computer.",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/candid-compatibility-detector",
+          "price_usd": 149,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/candid-compatibility-detector",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/candid-compatibility-detector",
+          "price_usd": 149,
+          "update_price_usd": 39,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "Quant Experiment Provenance Registry",
+      "repo": "quant-experiment-provenance-registry",
+      "language": "Python",
+      "price_usd": 149,
+      "update_price_usd": 39,
+      "category": "Quant Research",
+      "summary": "Provenance registry for reproducible quant experiments.",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/quant-experiment-provenance-registry",
+          "price_usd": 149,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/quant-experiment-provenance-registry",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/quant-experiment-provenance-registry",
+          "price_usd": 149,
+          "update_price_usd": 39,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "Market Data Freshness Engine",
+      "repo": "market-data-freshness-engine",
+      "language": "Python",
+      "price_usd": 199,
+      "update_price_usd": 49,
+      "category": "Quant Research",
+      "summary": "Detects stale financial market data with provenance and freshness scoring.",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/market-data-freshness-engine",
+          "price_usd": 199,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/market-data-freshness-engine",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/market-data-freshness-engine",
+          "price_usd": 199,
+          "update_price_usd": 49,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "Tool-Call Contract Validator",
+      "repo": "tool-call-contract-validator",
+      "language": "Python",
+      "price_usd": 149,
+      "update_price_usd": 39,
+      "category": "AI Agent Security",
+      "summary": "Contract validation for tool calls in AI agents.",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/tool-call-contract-validator",
+          "price_usd": 149,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/tool-call-contract-validator",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/tool-call-contract-validator",
+          "price_usd": 149,
+          "update_price_usd": 39,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "Deterministic Agent Replay SDK",
+      "repo": "deterministic-agent-replay-sdk",
+      "language": "Python",
+      "price_usd": 249,
+      "update_price_usd": 59,
+      "category": "AI Agent Security",
+      "summary": "Deterministic replay of AI-agent execution for reproducible debugging.",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/deterministic-agent-replay-sdk",
+          "price_usd": 249,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/deterministic-agent-replay-sdk",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/deterministic-agent-replay-sdk",
+          "price_usd": 249,
+          "update_price_usd": 59,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "Agent Skills QA & Packager",
+      "repo": "genesis-agent-skills-qa",
+      "language": "Python / TypeScript",
+      "price_usd": 29,
+      "update_price_usd": 5,
+      "category": "Agent Tooling",
+      "summary": "Lint and package Agent Skills with 0 config",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/genesis-agent-skills-qa",
+          "price_usd": 29,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/genesis-agent-skills-qa",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/genesis-agent-skills-qa",
+          "price_usd": 29,
+          "update_price_usd": 5,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "Repository Truth Context Compiler",
+      "repo": "genesis-repository-truth-context",
+      "language": "Python / TypeScript",
+      "price_usd": 39,
+      "update_price_usd": 9,
+      "category": "Context Engineering",
+      "summary": "Compile verified repository context facts for AI prompts",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/genesis-repository-truth-context",
+          "price_usd": 39,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/genesis-repository-truth-context",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/genesis-repository-truth-context",
+          "price_usd": 39,
+          "update_price_usd": 9,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "MCP Production Readiness Kit",
+      "repo": "genesis-mcp-production-readiness",
+      "language": "Python / TypeScript",
+      "price_usd": 29,
+      "update_price_usd": 0,
+      "category": "MCP Infrastructure",
+      "summary": "Test & stress-verify Model Context Protocol servers",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/genesis-mcp-production-readiness",
+          "price_usd": 29,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/genesis-mcp-production-readiness",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/genesis-mcp-production-readiness",
+          "price_usd": 29,
+          "update_price_usd": 0,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "OpenAPI to MCP Production Builder",
+      "repo": "genesis-openapi-mcp-builder",
+      "language": "Python / TypeScript",
+      "price_usd": 99,
+      "update_price_usd": 15,
+      "category": "Developer Tools",
+      "summary": "Generate ready-to-run MCP servers directly from OpenAPI specs",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/genesis-openapi-mcp-builder",
+          "price_usd": 99,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/genesis-openapi-mcp-builder",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/genesis-openapi-mcp-builder",
+          "price_usd": 99,
+          "update_price_usd": 15,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "Agent Instruction Conflict Linter",
+      "repo": "genesis-agent-instruction-linter",
+      "language": "Python / TypeScript",
+      "price_usd": 19,
+      "update_price_usd": 5,
+      "category": "Developer Workflow",
+      "summary": "Detect conflicting instructions in AGENTS.md, CLAUDE.md",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/genesis-agent-instruction-linter",
+          "price_usd": 19,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/genesis-agent-instruction-linter",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/genesis-agent-instruction-linter",
+          "price_usd": 19,
+          "update_price_usd": 5,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "Coding Agent Checkpoint & Resume Kit",
+      "repo": "genesis-agent-checkpoint-resume",
+      "language": "Python / TypeScript",
+      "price_usd": 19,
+      "update_price_usd": 5,
+      "category": "Agent Reliability",
+      "summary": "Capture frozen state of agent task for instant resume",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/genesis-agent-checkpoint-resume",
+          "price_usd": 19,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/genesis-agent-checkpoint-resume",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/genesis-agent-checkpoint-resume",
+          "price_usd": 19,
+          "update_price_usd": 5,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "AI CI Failure Triage",
+      "repo": "genesis-ai-ci-failure-triage",
+      "language": "Python / TypeScript",
+      "price_usd": 29,
+      "update_price_usd": 5,
+      "category": "CI/CD Automation",
+      "summary": "Parse CI test failure logs into structured actionable briefs",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/genesis-ai-ci-failure-triage",
+          "price_usd": 29,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/genesis-ai-ci-failure-triage",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/genesis-ai-ci-failure-triage",
+          "price_usd": 29,
+          "update_price_usd": 5,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "Agent Memory Hygiene Kit",
+      "repo": "genesis-agent-memory-hygiene",
+      "language": "Python / TypeScript",
+      "price_usd": 69,
+      "update_price_usd": 15,
+      "category": "Agent Memory",
+      "summary": "Audit and prune agent memories against staleness & PII",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/genesis-agent-memory-hygiene",
+          "price_usd": 69,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/genesis-agent-memory-hygiene",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/genesis-agent-memory-hygiene",
+          "price_usd": 69,
+          "update_price_usd": 15,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "LLM Cost Circuit Breaker",
+      "repo": "genesis-llm-cost-circuit-breaker",
+      "language": "Python / TypeScript",
+      "price_usd": 39,
+      "update_price_usd": 9,
+      "category": "FinOps / Cost Control",
+      "summary": "Enforce hard token and budget limits per session/day",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/genesis-llm-cost-circuit-breaker",
+          "price_usd": 39,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/genesis-llm-cost-circuit-breaker",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/genesis-llm-cost-circuit-breaker",
+          "price_usd": 39,
+          "update_price_usd": 9,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "Prompt & Model Regression Harness",
+      "repo": "genesis-prompt-regression-harness",
+      "language": "Python / TypeScript",
+      "price_usd": 59,
+      "update_price_usd": 9,
+      "category": "LLM Evaluation",
+      "summary": "Evaluate prompt and model versions against test fixtures",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/genesis-prompt-regression-harness",
+          "price_usd": 59,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/genesis-prompt-regression-harness",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/genesis-prompt-regression-harness",
+          "price_usd": 59,
+          "update_price_usd": 9,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "RAG Grounding Regression Kit",
+      "repo": "genesis-rag-grounding-regression",
+      "language": "Python / TypeScript",
+      "price_usd": 79,
+      "update_price_usd": 15,
+      "category": "RAG Reliability",
+      "summary": "Verify factual grounding of RAG output against sources",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/genesis-rag-grounding-regression",
+          "price_usd": 79,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/genesis-rag-grounding-regression",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/genesis-rag-grounding-regression",
+          "price_usd": 79,
+          "update_price_usd": 15,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "AI Numeric Truth Guard",
+      "repo": "genesis-ai-numeric-truth-guard",
+      "language": "Python / TypeScript",
+      "price_usd": 49,
+      "update_price_usd": 9,
+      "category": "Financial & Data Integrity",
+      "summary": "Reject or flag unsupported numbers in AI reports",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/genesis-ai-numeric-truth-guard",
+          "price_usd": 49,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/genesis-ai-numeric-truth-guard",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/genesis-ai-numeric-truth-guard",
+          "price_usd": 49,
+          "update_price_usd": 9,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "Browser Workflow to Agent Skill",
+      "repo": "genesis-browser-workflow-skill-builder",
+      "language": "Python / TypeScript",
+      "price_usd": 49,
+      "update_price_usd": 9,
+      "category": "Browser Automation",
+      "summary": "Convert captured browser workflows into reusable Agent Skills",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/genesis-browser-workflow-skill-builder",
+          "price_usd": 49,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/genesis-browser-workflow-skill-builder",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/genesis-browser-workflow-skill-builder",
+          "price_usd": 49,
+          "update_price_usd": 9,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "Release Risk & Changelog Agent",
+      "repo": "genesis-release-risk-changelog",
+      "language": "Python / TypeScript",
+      "price_usd": 29,
+      "update_price_usd": 5,
+      "category": "Release Engineering",
+      "summary": "Generate commit-backed changelog and breaking change risk score",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/genesis-release-risk-changelog",
+          "price_usd": 29,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/genesis-release-risk-changelog",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/genesis-release-risk-changelog",
+          "price_usd": 29,
+          "update_price_usd": 5,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "API Contract Drift Detector",
+      "repo": "genesis-api-contract-drift",
+      "language": "Python / TypeScript",
+      "price_usd": 39,
+      "update_price_usd": 9,
+      "category": "API Tooling",
+      "summary": "Compare OpenAPI/JSON Schema versions for breaking changes",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/genesis-api-contract-drift",
+          "price_usd": 39,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/genesis-api-contract-drift",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/genesis-api-contract-drift",
+          "price_usd": 39,
+          "update_price_usd": 9,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "Agent Skill Evaluation Harness",
+      "repo": "genesis-agent-skill-eval",
+      "language": "Python / TypeScript",
+      "price_usd": 59,
+      "update_price_usd": 9,
+      "category": "Agent Benchmarking",
+      "summary": "Benchmark agent skills with deterministic pass/fail tests",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/genesis-agent-skill-eval",
+          "price_usd": 59,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/genesis-agent-skill-eval",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/genesis-agent-skill-eval",
+          "price_usd": 59,
+          "update_price_usd": 9,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "Agent Workspace Preflight",
+      "repo": "genesis-agent-workspace-preflight",
+      "language": "Python / TypeScript",
+      "price_usd": 19,
+      "update_price_usd": 5,
+      "category": "Developer Tooling",
+      "summary": "Audit workspace hygiene and git status before launching agents",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/genesis-agent-workspace-preflight",
+          "price_usd": 19,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/genesis-agent-workspace-preflight",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/genesis-agent-workspace-preflight",
+          "price_usd": 19,
+          "update_price_usd": 5,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "MCP Quick Readiness Scan",
+      "repo": "genesis-mcp-quick-readiness-scan",
+      "language": "Python / TypeScript",
+      "price_usd": 19,
+      "update_price_usd": 5,
+      "category": "MCP Infrastructure",
+      "summary": "5-second smoke test verifying MCP protocol handshake & tool schemas",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/genesis-mcp-quick-readiness-scan",
+          "price_usd": 19,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/genesis-mcp-quick-readiness-scan",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/genesis-mcp-quick-readiness-scan",
+          "price_usd": 19,
+          "update_price_usd": 5,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "Agent Assurance Smoke Test",
+      "repo": "genesis-agent-assurance-smoke-test",
+      "language": "Python / TypeScript",
+      "price_usd": 29,
+      "update_price_usd": 5,
+      "category": "Agent Reliability",
+      "summary": "30-second audit of agent containment and non-destructive git policies",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/genesis-agent-assurance-smoke-test",
+          "price_usd": 29,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/genesis-agent-assurance-smoke-test",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/genesis-agent-assurance-smoke-test",
+          "price_usd": 29,
+          "update_price_usd": 5,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "Deterministic Replay Mini",
+      "repo": "genesis-deterministic-replay-mini",
+      "language": "Python / TypeScript",
+      "price_usd": 29,
+      "update_price_usd": 5,
+      "category": "Agent Debugging",
+      "summary": "Offline tool-call trajectory recorder and replay drift verifier",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/genesis-deterministic-replay-mini",
+          "price_usd": 29,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/genesis-deterministic-replay-mini",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/genesis-deterministic-replay-mini",
+          "price_usd": 29,
+          "update_price_usd": 5,
+          "status": "LIVE"
+        }
+      }
+    },
+    {
+      "name": "Tool Contract Lint",
+      "repo": "genesis-tool-contract-lint",
+      "language": "Python / TypeScript",
+      "price_usd": 19,
+      "update_price_usd": 5,
+      "category": "Developer Workflow",
+      "summary": "Validate function calling schemas and tool parameter types for LLMs",
+      "channels": {
+        "gitbuyer": {
+          "url": "https://gitbuyer.com/r/genesiscode2026/genesis-tool-contract-lint",
+          "price_usd": 19,
+          "status": "LIVE"
+        },
+        "x402": {
+          "url": "https://x402git.com/genesiscode2026/genesis-tool-contract-lint",
+          "agent_url": "https://x402git.com/api/r/genesiscode2026/genesis-tool-contract-lint",
+          "price_usd": 19,
+          "update_price_usd": 5,
+          "status": "LIVE"
+        }
+      }
+    }
+  ],
+  "public_companions": [
+    {
+      "slug": "agent-safety-field-guide",
+      "title": "Agent Safety Field Guide",
+      "category": "Open Discovery",
+      "type": "PUBLIC_COMPANION",
+      "url": "https://github.com/genesiscode2026/agent-safety-field-guide",
+      "status": "LIVE"
+    },
+    {
+      "slug": "mcp-security-readiness-guide",
+      "title": "MCP Security Readiness Guide",
+      "category": "Open Discovery",
+      "type": "PUBLIC_COMPANION",
+      "url": "https://github.com/genesiscode2026/mcp-security-readiness-guide",
+      "status": "LIVE"
+    },
+    {
+      "slug": "agent-skills-quality-schema",
+      "title": "Agent Skills Quality Schema",
+      "category": "Open Discovery",
+      "type": "PUBLIC_COMPANION",
+      "url": "https://github.com/genesiscode2026/agent-skills-quality-schema",
+      "status": "LIVE"
+    },
+    {
+      "slug": "rag-grounding-eval-benchmark-kit",
+      "title": "RAG Grounding Eval Benchmark Kit",
+      "category": "Open Discovery",
+      "type": "PUBLIC_COMPANION",
+      "url": "https://github.com/genesiscode2026/rag-grounding-eval-benchmark-kit",
+      "status": "LIVE"
+    },
+    {
+      "slug": "prompt-regression-examples",
+      "title": "Prompt Regression Examples",
+      "category": "Open Discovery",
+      "type": "PUBLIC_COMPANION",
+      "url": "https://github.com/genesiscode2026/prompt-regression-examples",
+      "status": "LIVE"
+    }
+  ],
+  "taxonomy_definitions": {
+    "ENTRY": "$19\u2013$29 accessible developer utilities with <60s time-to-value",
+    "UTILITY": "$29\u2013$49 targeted single-purpose tools for developer & CI pipelines",
+    "PRODUCTION": "$69\u2013$199 robust multi-tool infrastructure kits for production agents",
+    "PREMIUM": "$189\u2013$549 comprehensive enterprise assurance, quantitative & security suites"
+  },
+  "pipeline_products": []
+}

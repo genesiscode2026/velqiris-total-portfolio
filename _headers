@@ -3,4 +3,5 @@
   X-Content-Type-Options: nosniff
   X-XSS-Protection: 1; mode=block
   Referrer-Policy: strict-origin-when-cross-origin
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; connect-src 'self' wss://api.hyperliquid.xyz https://api.hyperliquid.xyz; img-src 'self' data: https:; object-src 'none'; base-uri 'self'; frame-ancestors 'none';
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://velqiris-acquisition.netlify.app https://genesis-agent-tools.genesisagenttools.workers.dev wss://api.hyperliquid.xyz https://api.hyperliquid.xyz; img-src 'self' data: https:; object-src 'none'; base-uri 'self'; frame-ancestors 'none';
+*/
