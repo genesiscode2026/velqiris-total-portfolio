@@ -262,7 +262,7 @@
       return `${p.name} ${p.category} ${p.summary} ${p.repo} ${p.language}`.toLowerCase().includes(q);
     });
 
-    if (countEl) countEl.textContent = `Showing ${filtered.length} of ${allLibraryProducts.length} verified packages ($19 – $549 USDC)`;
+    if (countEl) countEl.textContent = `Showing ${filtered.length} of ${allLibraryProducts.length} verified packages ($9 – $549 USDC)`;
     grid.replaceChildren();
 
     for (const p of filtered) {
@@ -278,22 +278,16 @@
 
       const actions = el('div', 'lib-actions');
       const x402Url = p.channels?.x402?.url || `https://x402git.com/genesiscode2026/${p.repo}`;
-      const gbUrl = p.channels?.gitbuyer?.url || `https://gitbuyer.com/r/genesiscode2026/${p.repo}`;
 
       const aX402 = el('a', 'button primary lib-btn', 'Buy on x402Git');
       aX402.href = x402Url;
       aX402.target = '_blank';
       aX402.rel = 'noopener';
 
-      const aGb = el('a', 'button ghost lib-btn', 'GitBuyer');
-      aGb.href = gbUrl;
-      aGb.target = '_blank';
-      aGb.rel = 'noopener';
-
-      const aMail = el('a', 'button ghost lib-btn', 'Bundle / License');
+      const aMail = el('a', 'button ghost lib-btn', 'Bundle / Base USDC');
       aMail.href = `mailto:chitara.trading@proton.me?subject=${encodeURIComponent(`VELQIRIS Package Inquiry: ${p.name} ($${p.price_usd})`)}&body=${encodeURIComponent(`Hello Velqiris,\n\nI would like to purchase or bundle:\n- Product: ${p.name} (${p.repo})\n- Listed Price: $${p.price_usd} USDC (Base)\n- Preferred Settlement: Base USDC / No-KYC Escrow\n`)}`;
 
-      actions.append(aX402, aGb, aMail);
+      actions.append(aX402, aMail);
       card.append(head, title, desc, repoLine, actions);
       grid.appendChild(card);
     }
